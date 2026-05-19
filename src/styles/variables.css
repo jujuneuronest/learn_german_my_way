@@ -1,0 +1,130 @@
+/* ── Light Mode Tokens ─────────────────────── */
+:root {
+  /* Main palette */
+  --green: #58cc02;
+  --green-dark: #46a302;
+  --orange: #ff9600;
+  --red: #ef4444;
+  --blue: #0ea5e9;
+  --blue-hover: #0284c7;
+  --blue-soft: #e0f2fe;
+  --grey-50: #f5f7fc;
+  --grey-100: #f0f0f5;
+  --grey-200: #e0e0e5;
+  --grey-300: #d1d5db;
+  --grey-500: #6b7280;
+  --grey-700: #4b4b4b;
+  --grey-900: #1e1e2e;
+  --white: #ffffff;
+  --nav-bg: #1a1a2e;
+
+  /* Semantic tokens */
+  --bg: var(--grey-50);
+  --card-bg: var(--white);
+  --text: var(--grey-900);
+  --text-muted: var(--grey-500);
+  --subtext: var(--grey-500);
+  --line-color: var(--grey-300);
+  --border: var(--line-color);
+
+  --primary: #0f172a;
+  --primary-light: #1e293b;
+  --accent: var(--blue);
+  --accent-hover: var(--blue-hover);
+  --accent-soft: var(--blue-soft);
+  --danger: var(--red);
+  --danger-soft: #fee2e2;
+  --success: #10b981;
+  --warning: #f59e0b;
+
+  --locked-bg: var(--grey-100);
+  --locked-text: #9ca3af;
+  --completed-bg: #e5f6d3;
+  --completed-border: var(--green);
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(0,0,0,0.05);
+  --shadow-sm: 0 4px 10px rgba(0,0,0,0.06);
+  --shadow: 0 4px 12px rgba(0,0,0,0.08), 0 2px 4px rgba(0,0,0,0.04);
+  --shadow-md: 0 8px 25px rgba(0,0,0,0.1);
+  --shadow-lg: 0 20px 35px rgba(0,0,0,0.15);
+  --modal-overlay: rgba(0,0,0,0.5);
+
+  /* Radius */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+  --radius-full: 50%;
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition: 0.2s ease;
+
+  /* Journey geometry */
+  --step-size: 120px;
+  --step-offset: 180px;
+  --arm-length: calc(var(--step-offset) - (var(--step-size) / 2));
+
+  /* Pills (grammar facts) */
+  --pill-bg: #e8f0fe;
+  --pill-color: #1a73e8;
+
+  /* Select / input */
+  --select-bg: var(--white);
+  --select-border: #e5e7eb;
+}
+
+/* ── Dark Mode Tokens ──────────────────────── */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f0f1a;
+    --card-bg: #1e1e2e;
+    --text: #e0e0f0;
+    --text-muted: #9ca3af;
+    --subtext: #9ca3af;
+    --line-color: #2d2d44;
+    --border: var(--line-color);
+    --nav-bg: #1a1a2e;
+
+    --primary: #e0e0f0;
+    --primary-light: #2a2a3a;
+
+    --accent: var(--blue);
+    --accent-hover: #0284c7;
+    --accent-soft: #1a3a5e;
+
+    --danger: #ef4444;
+    --danger-soft: #3a1e1e;
+    --success: #10b981;
+    --warning: #f59e0b;
+
+    --locked-bg: #2a2a3a;
+    --locked-text: #6b7280;
+    --completed-bg: #1e3a1e;
+    --completed-border: var(--green);
+
+    --shadow-xs: 0 1px 2px rgba(0,0,0,0.3);
+    --shadow-sm: 0 4px 10px rgba(0,0,0,0.3);
+    --shadow: 0 4px 12px rgba(0,0,0,0.3), 0 2px 4px rgba(0,0,0,0.2);
+    --shadow-md: 0 8px 25px rgba(0,0,0,0.4);
+    --shadow-lg: 0 20px 35px rgba(0,0,0,0.5);
+    --modal-overlay: rgba(0,0,0,0.7);
+
+    --select-bg: #2a2a3a;
+    --select-border: #3d3d5c;
+
+    --pill-bg: #2a3a5e;
+    --pill-color: #8ab4f8;
+  }
+}

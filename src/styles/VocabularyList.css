@@ -1,0 +1,229 @@
+@import './variables.css';
+
+/* ── Page layout ───────────────────────────── */
+.vocab-page {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 1rem;
+  color: var(--text);
+}
+
+.vocab-page h1 {
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+/* ── Progress bar ──────────────────────────── */
+.vocab-progress-summary {
+  margin-bottom: 1.5rem;
+}
+
+.vocab-progress-bar {
+  display: flex;
+  height: 24px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--border);
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+  margin-bottom: 0.5rem;
+}
+
+.vocab-progress-fill {
+  height: 100%;
+  transition: width 0.4s ease;
+}
+
+.incorrect-fill {
+  background: var(--danger);
+}
+
+.correct-fill {
+  background: var(--success);
+}
+
+.vocab-progress-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.incorrect-label {
+  color: var(--danger);
+}
+
+.correct-label {
+  color: var(--success);
+}
+
+/* ── Tabs ──────────────────────────────────── */
+.vocab-tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 1.5rem;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.vocab-tab {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  background: var(--bg);
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.vocab-tab.active {
+  background: var(--accent);
+  color: #fff;
+}
+
+.vocab-tab:hover:not(.active) {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+/* ── Word rows ─────────────────────────────── */
+.vocab-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.vocab-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 1rem;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  transition: background 0.15s, box-shadow 0.15s;
+}
+
+.vocab-row:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.vocab-row.incorrect {
+  border-left: 4px solid var(--danger);
+}
+
+.vocab-row.correct {
+  border-left: 4px solid var(--success);
+}
+
+/* Main text block */
+.vocab-row-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+  min-width: 0;
+  flex: 1 1 60%;
+}
+
+.vocab-row-main strong {
+  font-size: 1.05rem;
+  color: var(--text);
+  word-break: break-word;
+}
+
+.vocab-translation {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  word-break: break-word;
+}
+
+.feedback-msg {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text);
+  background: var(--accent-soft);
+  padding: 0.15rem 0.6rem;
+  border-radius: 12px;
+  white-space: nowrap;
+}
+
+/* Action buttons */
+.vocab-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.vocab-actions button {
+  background: var(--accent-soft);
+  border: none;
+  padding: 0.4rem 0.9rem;
+  border-radius: var(--radius-sm);
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  white-space: nowrap;
+}
+
+.vocab-actions button:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.vocab-actions button:active {
+  transform: scale(0.96);
+}
+
+/* Empty state */
+.empty-list-message {
+  font-style: italic;
+  color: var(--text-muted);
+  padding: 2rem 0;
+  text-align: center;
+}
+
+/* ── Responsive ─────────────────────────────── */
+@media (max-width: 600px) {
+  .vocab-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+    padding: 0.6rem 0.8rem;
+  }
+
+  .vocab-row-main {
+    flex: auto;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .vocab-actions {
+    justify-content: flex-end;
+  }
+
+  .vocab-actions button {
+    font-size: 0.8rem;
+    padding: 0.3rem 0.7rem;
+  }
+}
+
+/* Learning row style */
+.vocab-row.learning {
+  border-left: 4px solid var(--accent);
+}
+
+/* Progress bar fill for learning */
+.learning-fill {
+  background: var(--accent);
+}
+
+.learning-label {
+  color: var(--accent);
+}
